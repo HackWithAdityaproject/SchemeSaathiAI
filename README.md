@@ -31,9 +31,8 @@ Free-first MVP | React + Vite | Java 21 + Spring Boot | MongoDB | Google Gemini 
 21. Project Plan and Phases
 22. Success Metrics
 23. Risks and Mitigations
-24. Limitations
-25. Future Scope
-26. Disclaimer
+24. Future Scope
+
 
 ---
 
@@ -651,18 +650,10 @@ Dates are indicative and should be adjusted to the team's actual schedule.
 | Impersonation of a government site | Explicit disclaimer; links only to official portals |
 | Low digital literacy of target users | Plain language, multilingual and voice support on the roadmap |
 
----
-
-## 24. Limitations
-
-- Scheme records are starter examples, not a complete or live government database.
-- Eligibility matching is informational and is not an official determination.
-- Document parsing supports text-based PDFs only and does not perform OCR on scanned images.
-- Verify eligibility, deadlines, benefits, and application details on the linked official portals.
 
 ---
 
-## 25. Future Scope
+## 24. Future Scope
 
 - Expanded, verified central and state scheme database with automated freshness checks.
 - Multilingual AI assistance across major Indian languages.
