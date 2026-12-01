@@ -672,8 +672,3 @@ Dates are indicative and should be adjusted to the team's actual schedule.
 - Community facilitator mode for volunteers and service centres helping many users.
 - Additional state and central government scheme coverage.
 
----
-
-## 26. Disclaimer
-
-SchemeSaathi AI is an independent discovery and information platform. It is not an official government website and does not represent any government department. Eligibility results are informational only. Always verify scheme information through official portals before applying.
